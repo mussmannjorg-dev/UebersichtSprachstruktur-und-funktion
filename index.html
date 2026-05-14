@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprachliche Ebenen – Modalitäten und Qualitäten</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f2f5f9;
+            margin: 0;
+            padding: 30px 20px;
+            color: #1a2c3e;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            padding: 20px 24px 32px 24px;
+            overflow-x: auto;
+        }
+        h2 {
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #0b3b5f;
+            border-left: 5px solid #2c7da0;
+            padding-left: 18px;
+            font-weight: 600;
+        }
+        /* Tabelle Hauptbereich */
+        .speech-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+            min-width: 800px;
+        }
+        .speech-table th, .speech-table td {
+            border: 1px solid #cfdfed;
+            padding: 14px 12px;
+            vertical-align: top;
+            background-color: #ffffff;
+        }
+        .speech-table th {
+            background-color: #eef4fc;
+            font-weight: 700;
+            color: #004070;
+            text-align: center;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+        }
+        .speech-table td:first-child {
+            background-color: #f8fafd;
+            font-weight: 600;
+            width: 170px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .modalitaet-row td:first-child {
+            background-color: #eef2f7;
+            font-weight: 700;
+        }
+        .beschreibung-text {
+            font-size: 0.88rem;
+            line-height: 1.4;
+            color: #2c3e4e;
+        }
+        /* Unterer Bereich: zwei Qualitätsblöcke */
+        .qualities {
+            margin-top: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: space-between;
+        }
+        .quality-card {
+            flex: 1;
+            background: #fefcf5;
+            border-left: 6px solid;
+            border-radius: 20px;
+            padding: 18px 22px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .quality-card h3 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+        .quality-card p {
+            margin: 0;
+            line-height: 1.5;
+            color: #2c3e50;
+        }
+        .cognitive {
+            border-left-color: #2c7da0;
+        }
+        .cognitive h3 {
+            color: #1f6d8f;
+        }
+        .social-emotional {
+            border-left-color: #e6a017;
+        }
+        .social-emotional h3 {
+            color: #b5650e;
+        }
+        .badge-icon {
+            display: inline-block;
+            background: #d4e3f0;
+            border-radius: 30px;
+            padding: 2px 10px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-right: 8px;
+            color: #005c8a;
+        }
+        .footer-note {
+            margin-top: 24px;
+            font-size: 0.75rem;
+            color: #6c8eae;
+            text-align: right;
+            border-top: 1px solid #e2edf7;
+            padding-top: 14px;
+        }
+        @media (max-width: 780px) {
+            .container {
+                padding: 16px;
+            }
+            .speech-table th, .speech-table td {
+                padding: 10px 8px;
+            }
+            .quality-card {
+                min-width: 260px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>🗣️ Sprachliche Ebenen im Überblick</h2>
+
+    <div style="overflow-x: auto;">
+        <table class="speech-table">
+            <thead>
+                <tr>
+                    <th>Ebenen-Modalität</th>
+                    <th>phonetisch-<br>phonologische</th>
+                    <th>semantisch-<br>lexikalische</th>
+                    <th>syntaktisch-<br>morphologische</th>
+                    <th>kommunikativ-<br>pragmatische</th>
+                    <th>prosodische</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Zeile: Äußerungen produzieren -->
+                <tr class="modalitaet-row">
+                    <td>🗣️ <strong>Äußerungen produzieren</strong></td>
+                    <td><span class="beschreibung-text">Laute regelgerecht produzieren können</span></td>
+                    <td><span class="beschreibung-text">Wörter mit adäquater Bedeutung sagen können</span></td>
+                    <td><span class="beschreibung-text">Sätze grammatikalisch regelgerecht sagen können</span></td>
+                    <td><span class="beschreibung-text">wirksam ein Gespräch führen können</span></td>
+                    <td><span class="beschreibung-text">Betonung, Pausierung etc.</span></td>
+                </tr>
+                <!-- Zeile: Äußerungen verstehen -->
+                <tr>
+                    <td>👂 <strong>Äußerungen verstehen</strong></td>
+                    <td><span class="beschreibung-text">Laute unterscheiden können</span></td>
+                    <td><span class="beschreibung-text">Beabsichtigte Bedeutung von Wörtern verstehen</span></td>
+                    <td><span class="beschreibung-text">Grammatik von Sätzen verstehen können</span></td>
+                    <td><span class="beschreibung-text">Gesprächsthemen erkennen und Sprechakte verstehen</span></td>
+                    <td><span class="beschreibung-text">Betonung etc. verstehen</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Zusätzliche Qualitäten: Kognitive und sozial-emotionale Qualität der Sprachverwendung -->
+    <div class="qualities">
+        <div class="quality-card cognitive">
+            <h3>🧠 Kognitive Qualität der Sprachverwendung</h3>
+            <p>Z.B. Wissen über die spezifischen kulturellen Inhalte der Lebenswelt, abstraktes Denken über abwesende, mögliche oder vergangene Sachverhalte, Bewusstsein über Sprachstruktur.</p>
+        </div>
+        <div class="quality-card social-emotional">
+            <h3>❤️ Sozial-emotionale Qualität der Sprachverwendung</h3>
+            <p>Z.B. Orientierung am Gegenüber, sich an dessen/deren Interessen und Bedürfnissen orientieren können; Mut haben, Meinungen zu äußern, Selbstvertrauen, mit der Äußerung etwas erreichen zu können, diskutieren, argumentieren können, Themen initiieren und fortsetzen können.</p>
+        </div>
+    </div>
+    <div class="footer-note">
+        <span class="badge-icon">Referenzrahmen</span> Sprachliche Kompetenzdimensionen – angelehnt an gängige Modelle (z.B. GST, Bildungsstandards)
+    </div>
+</div>
+</body>
+</html>
